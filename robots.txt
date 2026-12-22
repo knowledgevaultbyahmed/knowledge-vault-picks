@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://knowledgevaultbyahmed.github.io/knowledge-vault-picks/sitemap.xml
